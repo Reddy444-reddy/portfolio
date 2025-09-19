@@ -1,0 +1,65 @@
+.hero{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 35px;
+}
+.hero img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+}
+.hero h1{
+    font-size: 50px;
+    font-weight: 600;
+    text-align: center;
+    width: 70%;
+}
+.hero h1 span {
+    color: transparent;
+    background: linear-gradient(270deg, #DF8908 10%, #B415FF 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+.hero p{
+    font-size: 20px;
+    text-align: center;
+    width: 50%;
+    line-height: 40px;
+}
+.hero-action{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+.hero-connect{
+    padding: 10px 20px;
+    border-radius: 50px;
+    background: linear-gradient(267deg, #DA7C25 0.36%, #B923E1 102.06%);
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.hero-resume{
+    padding: 10px 20px;
+    border-radius: 50px;
+    background: linear-gradient(267deg, #DA7C25 0.36%, #B923E1 102.06%);
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.hero-connect:hover {
+    transform: scale(1.05);
+    border: 2px solid white;
+}
+.hero-resume:hover {
+    transform: scale(1.05);
+    border-color: #B415FF;
+}
+ 
